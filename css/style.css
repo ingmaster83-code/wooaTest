@@ -183,3 +183,8 @@ img { max-width: 100%; }
 /* 문항 진행 페이지(?q=N): 큰 히어로·빵부스러기를 접어 문제와 선택지가 첫 화면에 바로 보이게 한다.
    스크롤 없이 답할 수 있어 상단 광고가 화면에 남는 시간이 늘고(조회가능률↑) 문항당 이동도 빨라진다. 고지문(.disclaimer-box)은 유지. */
 html.quiz-q .hero, html.quiz-q .breadcrumb { display: none; }
+
+/* 광고 라벨·간격 (2026-12-08): 버튼·검색창·게임 영역과 광고를 떨어뜨려 실수 클릭 방지 */
+.ad-label { font-size: 11px; color: #9CA3AF; text-align: center; margin: 0 0 6px; letter-spacing: .08em; }
+.main-col > .ad-slot { margin-top: 48px !important; }
+.test-search-wrap + .mobile-top-ad { margin: 56px 0 28px; }
